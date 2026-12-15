@@ -1,9 +1,9 @@
 public class Producto {
     private int codigo;
     private String nommbre;
-    private float precio;
+    private double precio;
 
-    public Producto(int codigo, String nommbre, float precio) {
+    public Producto(int codigo, String nommbre, double precio) {
         this.codigo = codigo;
         this.nommbre = nommbre;
         this.precio = precio;
@@ -25,7 +25,7 @@ public class Producto {
         this.nommbre = nommbre;
     }
 
-    public float getPrecio() {
+    public double getPrecio() {
         return precio;
     }
 
